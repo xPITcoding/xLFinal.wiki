@@ -1,7 +1,7 @@
 # Installation:
 
-xLFinal was written with Qt5.15.0 and requires the QtCharts module to run. [Qt](https://www.qt.io)
-In addition the alglib [alglib](https://www.alglib.net) and libtiff is needed [libTIFF](http://www.libtiff.org)
+xLFinal was written with [Qt5.15.0](https://www.qt.io) and requires the QtCharts module to run. 
+In addition the [alglib](https://www.alglib.net) and [libTIFF](http://www.libtiff.org) is needed. 
 
 The project contains a *.pro file for QtCreator assuming that the Alglib is installed in the following relative path
 ../../3rd_party/Alglib
