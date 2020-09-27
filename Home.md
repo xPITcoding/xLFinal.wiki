@@ -54,7 +54,10 @@ In 1 the post-processed data is displayed for either the left lung lobe, the rig
 
 Hence the data situation is different than in the planar mode and typically the frame rate is lower not all of the parameters can be calculated. However, the data display is organize in the same way. One indicates the graphical display of the post-processed data. The gray outer circular line is the average xray attenuation in the region of interest over the rotation angle, already after suppressing the intensity fluctuations of the xray tube. The continues black graph shows the filtered breathing curve with the black circles indicating the detected breathing peaks and the rectangles indication start inspiration and end expiration time points. The dash-dotted line symbolizes the level function used for detecting the breathing peaks. The light sector shows the angular region used for the analysis as selected in the home panel. Since the trend of the x-ray tube cannot completely removed it is important to at least cut a bit of the frames close to the start and end of the angular range. Two displays the obtained results and 4 allows to export the results as *.csv together with an image of the graph.
 
-<table>
+![](https://github.com/xPITcoding/xLFinal/raw/master/table_planar.png)
+
+![](https://github.com/xPITcoding/xLFinal/raw/master/table_CT_Mode.png)
+
 
 ## 3. The message and instruction panel:
 ![](https://github.com/xPITcoding/xLFinal/raw/master/manual_html_e18fc4ac4d48d393.png)
